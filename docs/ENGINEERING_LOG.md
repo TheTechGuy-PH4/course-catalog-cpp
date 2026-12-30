@@ -9,3 +9,10 @@
 - Added project-specific corrections, checks, setup instructions and CI.
 - Existing Git history and repository visibility are retained.
 - Local and remote validation are recorded in `VALIDATION.md`; historical coursework is not labeled as newly executed.
+
+## Completed cross-platform validation
+
+- [Run 52804835499](https://github.com/TheTechGuy-PH4/CS300/actions/runs/52804835499) passed Linux and Windows checks.
+- Tested maintained commit: `2428502fd6b93e6f81e555cbe80d6b13b1e053e9`.
+- Corrected a Windows path-separator mismatch in the preservation inventory; original hashes remained unchanged.
+- Recorded runtime examples and verification evidence. No application-source changes follow this passing run.

@@ -1,0 +1,22 @@
+{
+  "name": "CS300",
+  "tested_commit": "2428502fd6b93e6f81e555cbe80d6b13b1e053e9",
+  "workflow_run_id": 52804835499,
+  "conclusion": "success",
+  "jobs": [
+    {
+      "id": 163451297816,
+      "name": "build (windows-latest)",
+      "conclusion": "success"
+    },
+    {
+      "id": 163451298545,
+      "name": "build (ubuntu-latest)",
+      "conclusion": "success"
+    }
+  ],
+  "original_files_verified": 11,
+  "scope": "Maintained build and behavior, not a historical original-runtime reproduction.",
+  "ctest_entries_per_platform": 2,
+  "python_cli_scenarios_per_platform": 6
+}

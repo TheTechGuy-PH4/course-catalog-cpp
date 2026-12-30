@@ -57,3 +57,5 @@ python3 scripts/audit_originals.py
 [Audit findings](docs/AUDIT_FINDINGS.md) · [Algorithm choices](docs/ALGORITHMS.md) · [Validation](docs/VALIDATION.md) · [Class-to-maintained changes](docs/CLASS_TO_MAINTAINED_CHANGES.md)
 
 The original documents discuss vectors, hash tables and binary trees. The executable implements a **sorted vector**, not three interchangeable data structures or a performance benchmark. It does not create a term-by-term schedule or certify a real university degree plan.
+
+Verified on Linux and Windows: [passing GitHub Actions run](https://github.com/TheTechGuy-PH4/CS300/actions/runs/52804835499).
