@@ -1,0 +1,82 @@
+{
+  "source_commit": "afab8f89be13ca3981d7bd23618fa950c6838844",
+  "files": [
+    {
+      "path": "Binary Tree Pseudocode - Project One.docx",
+      "preserved_path": "archive/coursework/Binary Tree Pseudocode - Project One.docx",
+      "bytes": 18237,
+      "sha256": "edca3ea641bb5555c0209f859b0f106901ae75a298a2c6d0d1e07586e3b5870f",
+      "git_blob": "032b3abd50f653cd1afc7d05bde4ea26c4424410"
+    },
+    {
+      "path": "Curriculum.txt",
+      "preserved_path": "archive/coursework/Curriculum.txt",
+      "bytes": 339,
+      "sha256": "bc9d407053ab0eaa402f1732478ac56bf397d38029d082a6f2090b2a97520881",
+      "git_blob": "dcf0cb2e3bdac44261debb4f8d60c812d560cf14"
+    },
+    {
+      "path": "Hash Table Pseudocode - Project One.docx",
+      "preserved_path": "archive/coursework/Hash Table Pseudocode - Project One.docx",
+      "bytes": 18373,
+      "sha256": "826c1b9fba8d0354f861379cabecd4ee70fe9ec1a59c8747a463d64c63f6833e",
+      "git_blob": "a7950f86fd393f12da965a533639b1d924752ff3"
+    },
+    {
+      "path": "Project One - Practice Code.sln",
+      "preserved_path": "archive/coursework/Project One - Practice Code.sln",
+      "bytes": 1474,
+      "sha256": "1b90d6856cbaa3ed2b84edffef04e6b1ea9e19cbf97d658decbb1a0172fc49dc",
+      "git_blob": "cad4ffe77f88db3c59e9183082aeddce98b01a49"
+    },
+    {
+      "path": "Project One - Practice Code.vcxproj",
+      "preserved_path": "archive/coursework/Project One - Practice Code.vcxproj",
+      "bytes": 7329,
+      "sha256": "a84c641e7ce86867fce9247ba5cf850ebebcf7810527a7853135a11a130dc45d",
+      "git_blob": "935c92c9bff148b3032493c609657ef03e462e96"
+    },
+    {
+      "path": "Project One - Practice Code.vcxproj.filters",
+      "preserved_path": "archive/coursework/Project One - Practice Code.vcxproj.filters",
+      "bytes": 1102,
+      "sha256": "5598680b881af3b9734530acab33c86cb94d84a9f9c56197827c744188ff9064",
+      "git_blob": "91c6db016e2c28ce44585f141c1a827be18a14d7"
+    },
+    {
+      "path": "Project One - Practice Code.vcxproj.user",
+      "preserved_path": "archive/coursework/Project One - Practice Code.vcxproj.user",
+      "bytes": 168,
+      "sha256": "c06a75b13f855a94d46616796e024c52b499f8f92cf00ccb571ddbc6ff574676",
+      "git_blob": "0f14913f3c72094bb7b1e695e153ade04b17d5b0"
+    },
+    {
+      "path": "Project One Evaluation.docx",
+      "preserved_path": "archive/coursework/Project One Evaluation.docx",
+      "bytes": 13379,
+      "sha256": "9e5c55f638b91308bc42958d7712c93eacdf98d960e7103d4fc6735140273b27",
+      "git_blob": "d6458b75d8a2737ba666161af7f8c6f8ab7e8ade"
+    },
+    {
+      "path": "Project One.cpp",
+      "preserved_path": "archive/coursework/Project One.cpp",
+      "bytes": 5554,
+      "sha256": "9c8ad0d8e2d24d23cee6ffe4150744c9dc3881f82e4cf2bc9085e1f63509ff78",
+      "git_blob": "8ac2482aed2308f739245cf54459ce961e187dfd"
+    },
+    {
+      "path": "README.md",
+      "preserved_path": "archive/coursework/README.md",
+      "bytes": 1849,
+      "sha256": "7c3cd7651eb34e7b35146a362142fc1ef3aa30be9adcda813bfd4f626b18416b",
+      "git_blob": "ee239833333c59e61e737ebdc1a17457f8eb8906"
+    },
+    {
+      "path": "Vector Psuedocode - Project One.docx",
+      "preserved_path": "archive/coursework/Vector Psuedocode - Project One.docx",
+      "bytes": 18338,
+      "sha256": "84bec6926f905c8abaed53e3e9b15f5ada12b014b1d242b0c86e25a3f011fc3a",
+      "git_blob": "f9bb999bcab79858b49c738efc535e52a1c1be70"
+    }
+  ]
+}

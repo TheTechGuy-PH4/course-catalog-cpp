@@ -1,11 +1,59 @@
-# CS300
-What was the problem you were solving in the projects for this course?
-- The problems we that were attempting to solve in our projects was to able to write efficient code that could read course information from a file and store it in a data structure. Once the data was stored, we needed to be able to print the course info in alphanumeric order.
-How did you approach the problem? Condsider why data structures are important to understand.
-- I approached this issue by doing the reading to get a better understanding for all the data structures. Once I got an understanding for data structures, I was able to make an educated decision on which to use for the project. I think its important to understand different data structures because not all data structures are used for the same thing. Each can address a different issue that another may not. 
-How did you overcome any roadblocks you encountered while going through the activities or project?
-- Three major things helped me get through some issues I had. Stackflow, Google, and testing out different ways to go about the problem. 
-How has your work on this project expanded your approach to designing software and developing programs? 
-- I think learning how all the different data structures work and understanding how Runtime Analysis plays a major role into creating sustainable software will help me tremendously. I this will allow me to be able to make code that is more reliable and efficient. Which is always the goal.
-How has your work on this project evolved the way you write programs thta are maintainable, readable, and adaptable? 
-- I think it has taken my skill and understanding to next level. I think to have that deeper understanding of how more complex data structures and algorithms work will help me excel to start creating ideas that I have always had in my head. 
+# Course Catalog & Prerequisite Explorer
+
+Load a course list, look up a course, and see which earlier courses it depends on. This **C++17 command-line project** maintains the vector-based implementation from Phillip Hogan's undergraduate **CS300 — Data Structures and Algorithms** work at Southern New Hampshire University.
+
+The maintained edition repairs the loader and menu, makes reloads safe, validates prerequisite relationships, and distinguishes a course's direct requirements from its full prerequisite chain. The original reports, pseudocode, Visual Studio files and source remain preserved.
+
+## Build and run
+
+Requirements: a C++17 compiler, CMake 3.20 or later, and Python 3 for verification.
+
+```bash
+cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
+cmake --build build --config Release
+ctest --test-dir build -C Release --output-on-failure
+```
+
+From the repository root on Linux/WSL:
+
+```bash
+./build/course-catalog --list
+./build/course-catalog --course CSCI300
+./build/course-catalog --prerequisites CSCI400
+./build/course-catalog
+```
+
+With Visual Studio's CMake generator, use `build\Release\course-catalog.exe` on Windows. Running without arguments opens the interactive menu. `--help` lists the noninteractive commands; invalid arguments or input files return a nonzero status.
+
+## What the result means
+
+The sample contains **eight courses**. `CSCI400` directly requires `CSCI301` and `CSCI350`. Following both chains reveals **seven unique prerequisite courses**. A shared prerequisite is counted once; repeated queries do not accumulate a running total.
+
+See the actual [catalog output](docs/examples/catalog.txt) and [prerequisite output](docs/examples/prerequisites.txt). These text captures come from the maintained executable. They are not historical course-run results.
+
+## Supply a catalog
+
+```bash
+./build/course-catalog --file "path/to/courses.csv" --list
+```
+
+Each nonblank line contains `code,title,optional prerequisite codes`. There is no header. Fields are trimmed; quoted titles may contain commas and escaped double quotes. Multiline quoted fields are not supported. Codes are case-insensitive ASCII identifiers beginning with a letter. A missing prerequisite, duplicate course or prerequisite, or cyclic dependency rejects the entire load. A failed reload leaves the previous catalog unchanged; a successful reload replaces it.
+
+The supplied [`data/Curriculum.csv`](data/Curriculum.csv) is the original eight-course sample, copied without changing its bytes. Limits are 10,000 courses, 10 MiB of text, 65,536 characters per line, and 128 direct prerequisites per course.
+
+## Structure and verification
+
+| Path | Purpose |
+|---|---|
+| `include/catalog.hpp`, `src/catalog.cpp` | CSV loading, sorted vector, binary search and graph validation |
+| `src/main.cpp` | Interactive and scriptable command-line interface |
+| `tests/` | Parser/graph regressions and six end-to-end CLI scenarios |
+| `archive/coursework/` | All 11 original files, including four DOCX planning/evaluation documents |
+
+```bash
+python3 scripts/audit_originals.py
+```
+
+[Audit findings](docs/AUDIT_FINDINGS.md) · [Algorithm choices](docs/ALGORITHMS.md) · [Validation](docs/VALIDATION.md) · [Class-to-maintained changes](docs/CLASS_TO_MAINTAINED_CHANGES.md)
+
+The original documents discuss vectors, hash tables and binary trees. The executable implements a **sorted vector**, not three interchangeable data structures or a performance benchmark. It does not create a term-by-term schedule or certify a real university degree plan.

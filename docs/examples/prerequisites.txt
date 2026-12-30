@@ -1,0 +1,10 @@
+CSCI400 | Large Software Development
+  Direct prerequisites: CSCI301, CSCI350
+  All unique prerequisites, including prerequisite chains: 7
+    CSCI100
+    CSCI101
+    CSCI200
+    CSCI300
+    CSCI301
+    CSCI350
+    MATH201
